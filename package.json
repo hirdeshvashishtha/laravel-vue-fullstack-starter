@@ -1,0 +1,22 @@
+{
+  "name": "laravel-vue-fullstack-starter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "vue": "^3.5.0",
+    "pinia": "^3.0.0",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0",
+    "laravel-vite-plugin": "^2.0.0",
+    "@vitejs/plugin-vue": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
